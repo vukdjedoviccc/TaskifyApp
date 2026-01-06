@@ -1,0 +1,13 @@
+﻿node_modules/
+dist/
+.env
+*.log
+.angular/
+.idea/
+*.txt
+*.docx
+*.ps1
+*.md
+!README.md
+generated/
+nul
